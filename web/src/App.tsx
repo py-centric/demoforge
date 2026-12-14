@@ -41,6 +41,22 @@ export function App() {
   const shortcutsDialogRef = useRef<HTMLDialogElement | null>(null);
 
   const [theme, setTheme] = useState<ThemeMode>("dark");
+  const [calmMode, setCalmMode] = useState<boolean>(() => {
+    try {
+      return window.localStorage.getItem("pycentric_calm_mode") === "true";
+    } catch {
+      return false;
+    }
+  });
+
+  useEffect(() => {
+    document.documentElement.dataset.calm = calmMode ? "true" : "false";
+    try {
+      window.localStorage.setItem("pycentric_calm_mode", String(calmMode));
+    } catch {
+      // Ignore storage errors
+    }
+  }, [calmMode]);
   const [section, setSection] = useState<NavSection>("storyboard");
   const [role, setRole] = useState<RoleId>("admin");
   const [orgId, setOrgId] = useState<string>(ORGANIZATIONS[0].id);
@@ -458,6 +474,16 @@ export function App() {
               <option value="auditor">RBAC: Read-Only Auditor</option>
             </select>
           </div>
+
+          <button
+            type="button"
+            className="btn btn-secondary btn-sm"
+            onClick={() => setCalmMode((prev) => !prev)}
+            aria-pressed={calmMode}
+            title="Calm Mode (reduce motion & saturate)"
+          >
+            {calmMode ? "Calm: On" : "Calm"}
+          </button>
 
           <button
             type="button"
