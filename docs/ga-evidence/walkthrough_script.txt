@@ -1,0 +1,6 @@
+HOST: Welcome to DemoForge Enterprise Studio, the sovereign interactive product demo and walkthrough platform.
+HOST: In the Storyboard Editor, solutions engineers author multi-step product tours with clickable hotspots, voiceover scripts, and deterministic sixty-frames-per-second render plans backed by SHA-256 SQLite receipts.
+HOST: Switching to the Live Preview Player delivers a buyer-ready click-through experience with responsive desktop, tablet, and mobile viewports, synchronized closed captions, and zero-egress local telemetry.
+HOST: Buyer Analytics tracks completion rates, step-by-step drop-off funnels, enterprise account attribution in integer ZAR cents, and immutable evaluation receipts.
+HOST: From Embed and Export, teams copy responsive iframe snippets, download Kokoro narration scripts, or export GitOps-ready storyboard JSON bundles.
+HOST: Finally, Governance enforces POPIA Section 19 retention policies with sub-500-millisecond identity erasure, alongside Obsidian Dark, Daylight Ivory, and High-Contrast AAA themes with full keyboard shortcuts.

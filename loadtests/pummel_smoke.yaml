@@ -1,0 +1,13 @@
+execution:
+  - concurrency: 4
+    ramp-up: 1s
+    hold-for: 2s
+    scenario: demoforge_smoke
+
+scenarios:
+  demoforge_smoke:
+    requests:
+      - url: http://127.0.0.1:19101/health
+        method: GET
+      - url: http://127.0.0.1:19101/v1/pricing
+        method: GET

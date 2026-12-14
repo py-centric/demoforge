@@ -1,0 +1,78 @@
+1
+00:00:00,000 --> 00:00:03,594
+Welcome to DemoForge Enterprise
+Studio, the sovereign interactive
+
+2
+00:00:03,594 --> 00:00:07,189
+product demo and walkthrough
+platform.
+
+3
+00:00:07,609 --> 00:00:13,117
+In the Storyboard Editor, solutions
+engineers author multi-step product
+
+4
+00:00:13,117 --> 00:00:18,625
+tours with clickable hotspots,
+voiceover scripts, and deterministic
+
+5
+00:00:18,625 --> 00:00:24,133
+sixty-frames-per-second render plans
+backed by SHA-256 SQLite receipts.
+
+6
+00:00:24,553 --> 00:00:29,141
+Switching to the Live Preview Player
+delivers a buyer-ready click-through
+
+7
+00:00:29,141 --> 00:00:33,729
+experience with responsive desktop,
+tablet, and mobile viewports,
+
+8
+00:00:33,729 --> 00:00:38,317
+synchronized closed captions, and
+zero-egress local telemetry.
+
+9
+00:00:38,737 --> 00:00:42,401
+Buyer Analytics tracks completion
+rates, step-by-step drop-off funnels,
+
+10
+00:00:42,401 --> 00:00:46,065
+enterprise account attribution in
+integer ZAR cents, and immutable
+
+11
+00:00:46,065 --> 00:00:49,729
+evaluation receipts.
+
+12
+00:00:50,149 --> 00:00:55,549
+From Embed and Export, teams copy
+responsive iframe snippets, download
+
+13
+00:00:55,549 --> 00:01:00,950
+Kokoro narration scripts, or export
+GitOps-ready storyboard JSON bundles.
+
+14
+00:01:01,370 --> 00:01:06,761
+Finally, Governance enforces POPIA
+Section 19 retention policies with
+
+15
+00:01:06,761 --> 00:01:12,152
+sub-500-millisecond identity erasure,
+alongside Obsidian Dark, Daylight
+
+16
+00:01:12,152 --> 00:01:17,545
+Ivory, and High-Contrast AAA themes
+with full keyboard shortcuts.
