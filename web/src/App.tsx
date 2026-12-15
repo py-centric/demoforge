@@ -83,6 +83,9 @@ export function App() {
 
   useEffect(() => {
     document.documentElement.setAttribute("data-theme", theme);
+    document
+      .querySelector('meta[name="color-scheme"]')
+      ?.setAttribute("content", theme === "light" ? "light" : "dark");
   }, [theme]);
 
   const loadWorkspaceData = useCallback(async () => {

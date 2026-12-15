@@ -123,14 +123,15 @@ textarea:focus-visible {
 }
 
 .topbar {
-  height: 60px;
-  padding: 0 16px;
+  min-height: 60px;
+  padding: 8px 16px;
   background-color: var(--bg-surface);
   border-bottom: 1px solid var(--border-hairline);
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
+  gap: 8px 12px;
   position: sticky;
   top: 0;
   z-index: 30;
@@ -141,8 +142,11 @@ textarea:focus-visible {
 .switcher-group,
 .btn-row {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   gap: 8px;
+  max-width: 100%;
+  min-width: 0;
 }
 
 .brand-mark {
@@ -198,7 +202,8 @@ textarea:focus-visible {
 }
 
 .topbar-select-wide {
-  max-width: 280px;
+  max-width: min(280px, 100%);
+  min-width: 0;
 }
 
 .rbac-chip {
@@ -1453,7 +1458,7 @@ textarea:focus-visible {
 
 @media (max-width: 860px) {
   .workspace-body {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
   .sidebar {
     flex-direction: row;
