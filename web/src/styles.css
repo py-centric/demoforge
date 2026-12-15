@@ -199,6 +199,8 @@ textarea:focus-visible {
   font-size: 13px;
   font-weight: 500;
   cursor: pointer;
+  max-width: 100%;
+  min-width: 0;
 }
 
 .topbar-select-wide {
@@ -1457,6 +1459,26 @@ textarea:focus-visible {
 }
 
 @media (max-width: 860px) {
+  .topbar {
+    padding: 8px 10px;
+    gap: 8px;
+  }
+  .topbar-divider {
+    display: none;
+  }
+  .topbar-left,
+  .topbar-right,
+  .switcher-group,
+  .topbar-select,
+  .topbar-select-wide,
+  .rbac-chip {
+    width: 100%;
+    max-width: 100%;
+  }
+  .role-select {
+    flex: 1;
+    min-width: 0;
+  }
   .workspace-body {
     grid-template-columns: minmax(0, 1fr);
   }
